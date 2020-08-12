@@ -1,3 +1,11 @@
-cmake-build-debug
-.idea
-
+build/
+cmake-build-*/
+.idea/
+.DS_Store
+*.o
+*.a
+*.so
+*.dylib
+__pycache__/
+*.pyc
+.venv/
